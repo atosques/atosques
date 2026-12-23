@@ -14,4 +14,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I am a fourth year student pursuing a combined major in Computer Science and Environmental and Sustainability Sciences at Northeastern University. I have an interest in all things data! Data engineering, data analytics, and data science make me excited. I have proficiencies with the languages Python, SQL, Java, and TypeScript. I am familiar with HTML and CSS as well. I am looking forward to my career as I search for organizations that I can apply my skills at.
+I am a fourth year student pursuing a combined major in Computer Science and Environmental and Sustainability Sciences at Northeastern University. I have an interest in all things data! Data engineering, data analytics, and data science excite me. I have proficiencies with the languages Python, SQL, Java, and TypeScript. I am familiar with HTML and CSS as well. I am looking forward to my data career as I become available to work starting June 2027!
